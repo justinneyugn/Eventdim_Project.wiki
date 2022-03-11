@@ -12,3 +12,16 @@ Eventdim, an Eventbrite clone, is an event management and ticketing website that
 * The events are displayed in a grid-like pattern
 * The events display the title, date and time, location, price, and event organizer
 
+**4. Registration / Tickets (03/25/2022, 2 days)**
+* The "Tickets" button is displayed once an event is clicked on
+* Users can pick the amount of tickets to purchase
+* A "Checkout" button reroutes the user to a page to enter in their information
+* A sidebar is continually shown on the right side displaying the overall price
+
+**5. Categories (03/29/2022, 1 day)**
+* There is a bar above the events grid that displays all the categories
+
+**6. Bookmark Events (03/30/2022, 1 day)**
+* Logged in users can bookmark an event into their account
+
+**7. Production README (03/31/2022, 0.5 days)**
