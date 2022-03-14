@@ -42,7 +42,7 @@
   },
   errors: {
     login: ["Incorrect email/password combination"],
-    chirpForm: ["Event cannot be blank"],
+    eventForm: ["Event cannot be blank"],
   },
   session: { currentUserId: 23 }
 }
