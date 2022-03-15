@@ -16,7 +16,9 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `event`       | string    | not null                       |
+| `title`       | string    | not null                       |
+| `details`     | string    | not null                       |
+| `date`        | string    | not null
 | `creator_id`  | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
