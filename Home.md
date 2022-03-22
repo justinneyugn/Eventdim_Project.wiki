@@ -3,7 +3,7 @@ Welcome to the eventdim-Project wiki!
 # Eventdim Design Documents 
 
 
-[Eventdim Heroku]() (this link doesn't work yet :P)
+[Eventdim Heroku](https://eventdim.herokuapp.com/#/) 
 
 + [MVP list](mvp-list)
 + [Schema](schema)
